@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>97</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+            padding: 20px;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            padding: 20px;
+        }
+
+        .photo-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .photo-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+
+        .photo-container {
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .photo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .photo-card:hover .photo-container img {
+            transform: scale(1.1);
+        }
+
+        .photo-info {
+            padding: 25px;
+        }
+
+        .photo-title {
+            font-size: 1.5em;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .photo-description {
+            color: #666;
+            line-height: 1.6;
+            font-size: 0.95em;
+        }
+
+        .photo-meta {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+            font-size: 0.85em;
+            color: #999;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>97 skolis</h1>
+            <p>me-10a klasi</p>
+        </header>
+
+        <div class="gallery">
+            <div class="photo-card">
+                <div class="photo-container">
+                    <img src="https://cdn.discordapp.com/attachments/990578824997662780/1433869951445368863/20251028_143536.jpg?ex=690642f4&is=6904f174&hm=80808a4d1df8c42ba5d0c75ba139332ffa120ec95edba4b2b45671df1bb1de89&" alt="Mountain Landscape">
+                </div>
+                <div class="photo-info">
+                    <h2 class="photo-title">Purple Dildo</h2>
+                </div>
+            </div>
+
+            <div class="photo-card">
+                <div class="photo-container">
+                    <img src="https://cdn.discordapp.com/attachments/990578824997662780/1433871133991505970/20250923_1631550.jpg?ex=6906440e&is=6904f28e&hm=2003742b0e84d510cbef372953bd7023acc8495925329010df5d87532767ce80&" alt="Nika xucishbvili">
+                </div>
+                <div class="photo-info">
+                    <h2 class="photo-title">Tabata</h2>
+                </div>
+            </div>
+
+            <div class="photo-card">
+                <div class="photo-container">
+                    <img src="https://cdn.discordapp.com/attachments/990578824997662780/1433870268492681366/20251028_143439.jpg?ex=69064340&is=6904f1c0&hm=76e02fa3da001a94b7612ad5685a7effaa2bb4a3d7e788a1eba55283cae8f544&" alt="Night Sky">
+                </div>
+                <div class="photo-info">
+                    <h2 class="photo-title">Xuco</h2>
+                </div>
+            </div>
+
+            <div class="photo-card">
+                <div class="photo-container">
+                    <img src="https://cdn.discordapp.com/attachments/990578824997662780/1433874202695307284/IMG_20250620_212427.jpg?ex=690646ea&is=6904f56a&hm=540c54faad365eaf54b0c6e7584903d0e37c054126847cd1959bbbec1d7f4fba&" alt="Forest Path">
+                </div>
+                <div class="photo-info">
+                    <h2 class="photo-title">Cotne</h2>
+                </div>
+            </div>
+
+            <div class="photo-card">
+                <div class="photo-container">
+                    <img src="https://cdn.discordapp.com/attachments/990578824997662780/1433874447596781628/20250903_120528.jpg?ex=69064724&is=6904f5a4&hm=0d5e3170edf053fcea0d569a4ccd434b424668385209f20bbc84efcc32e52e59&" alt="Northern Lights">
+                </div>
+                <div class="photo-info">
+                    <h2 class="photo-title">Sandro</h2>
+                </div>
+            </div>
+
+            <div class="photo-card">
+                <div class="photo-container">
+                    <img src="https://cdn.discordapp.com/attachments/990578824997662780/1433874944474877992/IMG_20251031_214656_430.jpg?ex=6906479a&is=6904f61a&hm=ee12bb617880e990be8aea29f12d8ab544570d7298501e24d52fc1d93eca0e18&" alt="Lake Reflection">
+                </div>
+                <div class="photo-info">
+                    <h2 class="photo-title">Luka</h2>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
